@@ -1,37 +1,28 @@
 Smart Task Manager
 
-A console-based Java application in package com.First to manage tasks in memory using HashMap<Integer, Task> (no database).
+Console app in Java (com.First) storing tasks in RAM with no database.
 
-What It Does
+Actions
 
-• Add tasks under Personal or Professional
-• View Personal, Professional, or all tasks
-• Update a task title by ID
-• Delete a task by ID
-• Search a task by ID
-• Mark a task as completed
+• Create Personal or Professional entries
+• List one group or everything
+• Edit text, remove, look up, or finish an item by number
 
-Project Files
+Layout
 
-• com/First/SmartExecution.java — menu loop, input handling, ID counter
-• com/First/TaskOperations.java — task operations interface
-• com/First/TaskService.java — HashMap<Integer, Task> implementation
-• com/First/Task.java — task model and console output format
-• com/First/Category.java — category wrapper
+• src/com/First/ — 5 Java files (entry, contract, service, item, group)
+• src/module-info.java — Eclipse module file
+• docs/ — Word write-up (download to read)
 
-How to Run
+Build & Run
 
 bash
-javac com/First/*.java
-java com.First.SmartExecution
+javac -d bin src/module-info.java src/com/First/*.java
+java -cp bin com.First.SmartExecution
 Use code with caution.
 
-Limitations
+Limits
 
-• Data resets when the program exits (in-memory only).
-• HashMap does not guarantee display order.
-• Blank titles are not blocked.
-
-Documentation
-
-Full project notes are in docs/Smart_Task_Manager_Documentation.docx.
+• Closing clears all entries.
+• Listing order is not fixed.
+• Empty text is allowed.
